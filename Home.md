@@ -1,1 +1,1 @@
-# Welcome to the QueryRouter Wiki 🚀
+Welcome to the QueryRouter Wiki 🚀
